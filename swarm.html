@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset='UTF-8'>
+<meta http-equiv='Content-Security-Policy' content="default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self';">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>PreCog Swarm HQ — Autonomous Enterprise Simulation</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -421,12 +422,12 @@
 <body>
     <!-- Top Header -->
     <header>
-        <div style="display: flex; align-items: center; gap: 20px;">
+        <div>
             <a href="index.html" class="brand-area">
                 <div class="crest">P</div>
                 PreCog Swarm Simulation HQ
             </a>
-            <span style="font-size: 0.75rem; color: var(--emerald); font-family: 'JetBrains Mono', monospace; background: rgba(16,185,129,0.1); padding: 4px 10px; border-radius: 12px; border: 1px solid var(--emerald);">
+            <span>
                 ● 6 AGENTS SYNCHRONIZED
             </span>
         </div>
@@ -434,36 +435,36 @@
         <!-- Treasury Ticker -->
         <div class="treasury-ticker">
             <div class="ticker-stat">
-                <span style="color:var(--text-muted);">TREASURY:</span>
-                <span class="stat-val" id="treasuryVal" style="color:var(--gold);">$100,267.22</span>
+                <span>TREASURY:</span>
+                <span class="stat-val" id="treasuryVal">$100,267.22</span>
             </div>
             <div class="ticker-stat">
-                <span style="color:var(--text-muted);">BTC:</span>
-                <span class="stat-val" id="btcVal" style="color:#f59e0b;">0.842 BTC</span>
+                <span>BTC:</span>
+                <span class="stat-val" id="btcVal">0.842 BTC</span>
             </div>
             <div class="ticker-stat">
-                <span style="color:var(--text-muted);">ETH:</span>
-                <span class="stat-val" id="ethVal" style="color:#a855f7;">14.20 ETH</span>
+                <span>ETH:</span>
+                <span class="stat-val" id="ethVal">14.20 ETH</span>
             </div>
             <div class="ticker-stat">
-                <span style="color:var(--text-muted);">ECOCASH:</span>
-                <span class="stat-val" id="ecoVal" style="color:var(--emerald);">$1,450.00</span>
+                <span>ECOCASH:</span>
+                <span class="stat-val" id="ecoVal">$1,450.00</span>
             </div>
             <div class="ticker-stat">
-                <span style="color:var(--text-muted);">OPS/HR:</span>
-                <span class="stat-val" id="opsHrVal" style="color:var(--primary);">+384 Tasks</span>
+                <span>OPS/HR:</span>
+                <span class="stat-val" id="opsHrVal">+384 Tasks</span>
             </div>
         </div>
 
         <!-- Speed & Audio Controls -->
         <div class="sim-controls">
-            <button class="ctrl-btn" id="btnSound" onclick="toggleAudio()">🔊 SFX: ON</button>
-            <button class="ctrl-btn" onclick="setSpeed(0, this)">⏸ Pause</button>
-            <button class="ctrl-btn active" onclick="setSpeed(1, this)">1x</button>
-            <button class="ctrl-btn" onclick="setSpeed(2, this)">2x</button>
-            <button class="ctrl-btn" onclick="setSpeed(5, this)">5x Turbo</button>
-            <button class="ctrl-btn" style="background:var(--accent); border-color:var(--accent); color:white;" onclick="triggerSwarmSurge()">⚡ Swarm Surge</button>
-            <a href="index.html" class="ctrl-btn" style="text-decoration:none;">Exit HQ</a>
+            <button class="ctrl-btn" id="btnSound">🔊 SFX: ON</button>
+            <button class="ctrl-btn">⏸ Pause</button>
+            <button class="ctrl-btn active">1x</button>
+            <button class="ctrl-btn">2x</button>
+            <button class="ctrl-btn">5x Turbo</button>
+            <button class="ctrl-btn">⚡ Swarm Surge</button>
+            <a href="index.html" class="ctrl-btn">Exit HQ</a>
         </div>
     </header>
 
@@ -473,7 +474,7 @@
         <div class="sidebar-left">
             <div class="panel-title">
                 <span>SWARM ROSTER</span>
-                <span style="color:var(--primary);" id="activeCount">6 ACTIVE</span>
+                <span id="activeCount">6 ACTIVE</span>
             </div>
             <div class="agent-list" id="agentList">
                 <!-- Agent cards rendered via JS -->
@@ -485,20 +486,20 @@
             <canvas id="hqCanvas"></canvas>
 
             <!-- Room Labels -->
-            <div class="room-overlay" style="top: 25px; left: 35px;">🏛️ Boardroom & Treasury (BlueHound CFO)</div>
-            <div class="room-overlay" style="top: 25px; right: 40px;">📡 Threat & Bounty Radar War Room</div>
-            <div class="room-overlay" style="top: 48%; left: 35px;">⚙️ Engineering & Testing Foundry</div>
-            <div class="room-overlay" style="top: 48%; right: 40px;">💼 Client Outreach & Deal Suite</div>
-            <div class="room-overlay" style="bottom: 25px; left: 35px;">🔬 Alpha Research & Market Lab</div>
-            <div class="room-overlay" style="bottom: 25px; right: 40px;">🛍️ E-Commerce & Dropship Bay</div>
-            <div class="room-overlay" style="top: 48%; left: 46%; transform: translate(-50%, -50%);">☕ Break & Resource Mesh</div>
+            <div class="room-overlay">🏛️ Boardroom & Treasury (BlueHound CFO)</div>
+            <div class="room-overlay">📡 Threat & Bounty Radar War Room</div>
+            <div class="room-overlay">⚙️ Engineering & Testing Foundry</div>
+            <div class="room-overlay">💼 Client Outreach & Deal Suite</div>
+            <div class="room-overlay">🔬 Alpha Research & Market Lab</div>
+            <div class="room-overlay">🛍️ E-Commerce & Dropship Bay</div>
+            <div class="room-overlay">☕ Break & Resource Mesh</div>
         </div>
 
         <!-- Right Sidebar: Inspector & Directives -->
         <div class="sidebar-right">
             <div class="panel-title">
                 <span>AGENT INSPECTOR</span>
-                <span id="inspectorStatus" style="color:var(--emerald);">RUNNING</span>
+                <span id="inspectorStatus">RUNNING</span>
             </div>
             <div class="inspector-body" id="inspectorContent">
                 <!-- Inspector populated via JS on agent selection -->
@@ -734,13 +735,13 @@
                         <div class="meter-box">
                             <span>ENERGY ${Math.round(agent.energy)}%</span>
                             <div class="meter-bar-bg">
-                                <div class="meter-bar-fill" style="width:${agent.energy}%; background:var(--emerald);"></div>
+                                <div class="meter-bar-fill"></div>
                             </div>
                         </div>
                         <div class="meter-box">
                             <span>FOCUS ${Math.round(agent.focus)}%</span>
                             <div class="meter-bar-bg">
-                                <div class="meter-bar-fill" style="width:${agent.focus}%; background:var(--primary);"></div>
+                                <div class="meter-bar-fill"></div>
                             </div>
                         </div>
                     </div>
@@ -763,10 +764,10 @@
             const a = selectedAgent;
             insp.innerHTML = `
                 <div class="inspector-agent-hero">
-                    <div class="inspector-avatar" style="border-color:${a.color};">${a.icon}</div>
+                    <div class="inspector-avatar">${a.icon}</div>
                     <div>
-                        <h3 style="color:white; font-size:1.15rem;">${a.name}</h3>
-                        <div style="color:${a.color}; font-size:0.78rem; font-family:'JetBrains Mono',monospace;">${a.role}</div>
+                        <h3>${a.name}</h3>
+                        <div>${a.role}</div>
                     </div>
                 </div>
 
@@ -777,40 +778,40 @@
                 <div class="stat-grid">
                     <div class="stat-card">
                         <div class="stat-card-title">Cumulative Value</div>
-                        <div class="stat-card-val" style="color:var(--gold);">${a.revenueGenerated}</div>
+                        <div class="stat-card-val">${a.revenueGenerated}</div>
                     </div>
                     <div class="stat-card">
                         <div class="stat-card-title">Location / Station</div>
-                        <div class="stat-card-val" style="font-size:0.85rem; color:var(--primary);">${ROOMS[a.room].name}</div>
+                        <div class="stat-card-val">${ROOMS[a.room].name}</div>
                     </div>
                     <div class="stat-card">
                         <div class="stat-card-title">Compute Allocation</div>
-                        <div class="stat-card-val" style="color:var(--emerald);">Unlimited Free</div>
+                        <div class="stat-card-val">Unlimited Free</div>
                     </div>
                     <div class="stat-card">
                         <div class="stat-card-title">Autonomy Status</div>
-                        <div class="stat-card-val" style="color:#a855f7;">Full Sovereign</div>
+                        <div class="stat-card-val">Full Sovereign</div>
                     </div>
                 </div>
 
-                <div style="margin-bottom:18px;">
-                    <div style="font-size:0.75rem; color:var(--text-muted); text-transform:uppercase; margin-bottom:6px;">Current Pipeline</div>
-                    <div style="background:rgba(0,0,0,0.5); padding:10px; border-radius:8px; border:1px solid var(--border); font-size:0.82rem; font-family:'JetBrains Mono',monospace; color:#d1d5db;">
+                <div>
+                    <div>Current Pipeline</div>
+                    <div>
                         ${a.activeTask}
                     </div>
                 </div>
 
                 <div class="directives-area">
                     <h4>Direct Swarm Action</h4>
-                    <button class="directive-btn" onclick="issueDirective('${a.id}', 'surge')">
+                    <button class="directive-btn">
                         <span>⚡ Prioritize High-Yield Tasks</span>
                         <span>&rarr;</span>
                     </button>
-                    <button class="directive-btn" onclick="issueDirective('${a.id}', 'collab')">
+                    <button class="directive-btn">
                         <span>🤝 Mesh Resources with Swarm</span>
                         <span>&rarr;</span>
                     </button>
-                    <button class="directive-btn" onclick="issueDirective('${a.id}', 'recharge')">
+                    <button class="directive-btn">
                         <span>☕ Route to Recharge & Coffee</span>
                         <span>&rarr;</span>
                     </button>
@@ -862,7 +863,7 @@
             div.className = 'log-entry';
             div.innerHTML = `
                 <span class="log-time">[${timeStr}]</span>
-                <span class="log-agent" style="color:${color};">${agent}:</span>
+                <span class="log-agent">${agent}:</span>
                 <span class="log-text">${msg}</span>
             `;
             container.prepend(div);

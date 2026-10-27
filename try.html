@@ -1,7 +1,8 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
+    <meta charset='UTF-8'>
+<meta http-equiv='Content-Security-Policy' content="default-src 'self'; script-src 'none'; object-src 'none'; base-uri 'none'; style-src 'self'; img-src 'self'; connect-src 'self'; form-action 'self';">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Client Onboarding & Audit Intake — PreCog Holdings</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -146,7 +147,7 @@
     </style>
 </head>
 <body>
-    <div style="max-width: 680px; width: 100%;">
+    <div>
         <a href="index.html" class="nav-back">&larr; Back to PreCog Holdings</a>
     </div>
 
@@ -159,16 +160,16 @@
 
         <form action="https://formsubmit.co/timlangeveldt@gmail.com" method="POST">
             <input type="hidden" name="_subject" value="PreCog Holdings - New Client Engagement Request">
-            <input type="hidden" name="_captcha" value="false">
+            <input type="hidden" name="_captcha" value="true">
 
             <div class="form-group">
                 <label for="name">Your Name / Organization</label>
-                <input type="text" id="name" name="name" placeholder="e.g. Acme Corp / Alex Mercer" required>
+                <input type="text" id="name" name="name" placeholder="e.g. Acme Corp / Alex Mercer" required maxlength="120">
             </div>
 
             <div class="form-group">
                 <label for="email">Contact Email</label>
-                <input type="email" id="email" name="email" placeholder="contact@example.com" required>
+                <input type="email" id="email" name="email" placeholder="contact@example.com" required maxlength="254" autocomplete="email">
             </div>
 
             <div class="form-group">
@@ -193,8 +194,8 @@
 
         <div class="rails-info">
             <div>ACCEPTED PAYMENT RAILS:</div>
-            <div style="margin-top: 4px; color: var(--gold);">₿ Bitcoin (Taproot) · ⟠ Ethereum / USDT · 📱 EcoCash/WorldRemit (+263 77 491 7252) · 💳 Stripe</div>
-            <div style="margin-top: 8px; font-size: 0.75rem; color: #6b7280;">OPERATOR: BLUEHOUND · PRINCIPAL: TIMMINS EDGAR LANGEVELDT</div>
+            <div>₿ Bitcoin (Taproot) · ⟠ Ethereum / USDT · 📱 EcoCash/WorldRemit (+263 77 491 7252) · 💳 Stripe</div>
+            <div>OPERATOR: BLUEHOUND · PRINCIPAL: TIMMINS EDGAR LANGEVELDT</div>
         </div>
     </div>
 </body>
